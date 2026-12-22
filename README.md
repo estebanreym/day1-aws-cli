@@ -2,7 +2,7 @@
 
 ## What I Built
 - I authenticated  AWS CLI v2 with IAM Identity Center (`PowerUserAccess` short-lived SSO session).
-- Queried live AWS EC2 regions, then parsed the JSON response with `jq`, sorted in alphabetical ordery, and saved the inventory to `regions.txt`.
+- Queried live AWS EC2 regions, then parsed the JSON response with `jq`, sorted in alphabetical order, and saved the inventory to `regions.txt`.
 - Initialized a Git repository and published it via GitHub CLI (`gh`).
 
 ## Key Commands Used
